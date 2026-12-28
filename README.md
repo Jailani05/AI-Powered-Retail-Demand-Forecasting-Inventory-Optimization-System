@@ -230,24 +230,23 @@ Key Analysis:
 
 1. Sales Performance
 
-"Sales Performance" (Images/Sales-Performance.png)
+![Sales Performance](Sales.png)
 
 2. Product Intelligence
 
-"Product Intelligence" (Images/Product-Intelligence.png)
+![Product Intelligence](Product.png)
 
 3. Customer Intelligence
 
-"Customer Intelligence" (Images/Customer-Intelligence.png)
+![Customer Intelligence](Customer.png)
 
 4. Inventory & Stock Optimization
 
-"Inventory & Stock Optimization" (Images/Inventory-Stock-Optimization.png)
+![Inventory & Stock Optimization](Inventory.png)
 
 5. Store & Regional Performance
 
-"Store & Regional Performance" (Images/Store-Regional-Performance.png)
-
+![Store & Regional Performance](Store.png)
 ---
 
 💡 Key Business Insights
